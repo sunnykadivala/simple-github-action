@@ -1,0 +1,17 @@
+name: Validate Files
+on: push
+jobs: 
+  validate-files: 
+    runs-on: ubuntu-latest
+    steps: 
+      - name: Get Repo Code
+        uses: actions/checkout@v4
+
+      - name: Validate Html Files
+        run: test -f index.html
+
+      - name: Validate JS Files
+        run: test -f script.js
+
+      - name: Validate JS Code
+        run: node --check script.js
