@@ -1,1 +1,1 @@
-conole.log("Hello from Script JS File")
+console.log("Hello from Script JS Fi
